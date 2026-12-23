@@ -1,0 +1,14 @@
+{
+  "pr": 1872,
+  "base_sha": "6d2ce9a6f6ed3828d376863bfedd5fc0b86fee4f",
+  "head_sha": "db885ad31b03db8aa7a5ccdd263d170ed966d618",
+  "generated": "2026-12-22T06:17:06Z",
+  "counts": {
+    "changed": 0,
+    "added": 0,
+    "removed": 0,
+    "unchanged": 1292
+  },
+  "images": [],
+  "screens": []
+}
